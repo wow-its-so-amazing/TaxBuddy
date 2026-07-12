@@ -1,0 +1,6 @@
+{
+  "name": "TaxBuddy",
+  "description": "AI 연말정산 및 세금 신고 비서 - 맞춤형 소득 공제 체크리스트 및 필요 서류 가이드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
